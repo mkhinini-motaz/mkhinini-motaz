@@ -65,6 +65,13 @@ For my own projects I tune Claude Code and measure each change on my session tra
 - 44% smaller rules files across 10 repositories: I moved narrative into notes that load on demand, and a hook blocks any file over 40,000 bytes.
 - About 9% less starting context: skills unused for 30 days show by name only, which saves about 6k tokens a session.
 - A token report from my transcripts showed that subagents used 65% of input tokens. In one session, 221 agent wake-ups made up 70% of the main thread, so I now limit large fan-outs.
+- I re-measure each change about two weeks after it ships. On 1 December:
+  - a Notion CLI served 98% of page reads;
+  - scripted browser checks cut browser-tool calls from 1,792 to 49 per 14 days;
+  - a command-line Apify client replaced its connector entirely.
+- The same re-measure found two misses, now fixed:
+  - A hook that warns before large fan-outs fired on only 28 of 44, because agent wake-ups reset its count. On the same five fan-outs its estimate went from 1.7–6.2 times too low to 0.6–2.2 times.
+  - Worker agents polled running jobs with `sleep`, which the harness blocked 50 times in 11 days. A `bg wait` command replaces it.
 - An eval suite scores my advisor agents' answers ([founder-advisors](https://github.com/mkhinini-motaz/founder-advisors)) against a checklist, next to a baseline without the advisor.
 - Two popular tools didn't fit my setup. That says nothing against them, and many people use both:
   - [rtk](https://github.com/rtk-ai/rtk) compresses command output. On 250 of my real commands it saved 0.1% of input tokens.
