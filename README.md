@@ -43,7 +43,7 @@ These repositories hold the code I wrote before coding agents. Their history is 
 ## Work
 
 - **Decade**, since 2025: software engineer on e-commerce sites for major French retailers, with React, Next.js and TypeScript. Product, search and listing pages, and the shared components behind them, in a team of about 40.
-- **Think-it**, 2024 to 2025: the MDS connector UI, a Gaia-X project funded by the German Federal Ministry of Transport. Server-side rendering, SEO, Playwright end-to-end tests and code reviews.
+- **Think-it**, 2024 to 2025: the MDS connector UI, a Gaia-X project funded by the German Federal Ministry of Transport ([45 merged pull requests](https://github.com/Mobility-Data-Space/mds-edc-ui/pulls?q=is%3Apr+author%3Amkhinini-motaz+is%3Amerged)). Server-side rendering, SEO, Playwright end-to-end tests and code reviews.
 - **GhostChef restaurant**, 2021 to 2023: co-founder. I was the sole technical lead and also ran operations: clients, suppliers, marketing and finances.
 - **Anypli**, 2018 to 2022: full-stack work with Laravel, MySQL, React, Next.js, Vue.js and Nuxt. Anypli placed me with client teams such as Webdentiste and Rise Up, and I led the technical side of client projects.
 - **Subvitamine**, near Montpellier, France, 2018: my final-year engineering internship.
