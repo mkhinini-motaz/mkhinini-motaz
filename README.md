@@ -13,6 +13,7 @@ Now I'm a software engineer at Decade, on high-traffic French e-commerce sites. 
   - Five UI languages, among them Arabic and two forms of Tunisian Arabic. Car handover works offline on the phone, and money is stored in integer millimes, never floats.
 - **First Car Rental** ([app](https://github.com/mkhinini-motaz/car), [API](https://github.com/mkhinini-motaz/carapi)): the same idea, written by hand from 2024 to 2025.
 - **[msk-log](https://www.npmjs.com/package/msk-log)** ([code](https://github.com/mkhinini-motaz/logger)): a small npm logger from 2018 that colours console output and can write it to a file.
+- **[dev-notes](https://github.com/mkhinini-motaz/dev-notes)**: short notes on build problems I hit with Expo and React Native, one per file.
 
 ## Claude Code skills and plugins
 
