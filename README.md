@@ -1,6 +1,6 @@
 I'm a full-stack engineer in M'saken, Tunisia. I build web and mobile products with React, Next.js, TypeScript, Laravel and React Native, and I like owning the whole product, from the API to the phone app. [A restaurant I co-founded](https://www.facebook.com/ghostchef.tn) ran on the platform I wrote by hand, at 200+ orders a day at peak.
 
-Now I'm a software engineer at Decade, on high-traffic French e-commerce sites. Before that I worked on the [Mobility Data Space connector UI](https://github.com/Mobility-Data-Space/mds-edc-ui) at Think-it, and on client projects at Anypli.
+Now I'm a software engineer at Decade, on high-traffic French e-commerce sites, in a project team of about 40. Before that I led on the technical side at Think-it, on the [Mobility Data Space connector UI](https://github.com/Mobility-Data-Space/mds-edc-ui), and on client projects at Anypli. That makes about 8 years, counting the years I ran GhostChef.
 
 ## Projects
 
@@ -27,7 +27,7 @@ Each repository installs as a Claude Code plugin. The skills are `SKILL.md` fold
 
 ## Code written by hand
 
-These repositories hold the code I wrote before coding agents. Their history is mine, apart from a few early commits by two other people in `food-client`.
+These repositories hold the code I wrote before coding agents. Their code history is mine, apart from a few early commits by two other people in `food-client`. Claude Code wrote their READMEs.
 
 | Repository | What it is | Years | Stack |
 |---|---|---|---|
@@ -43,11 +43,15 @@ These repositories hold the code I wrote before coding agents. Their history is 
 
 ## Work
 
-- **Decade**, since 2025: software engineer on e-commerce sites for major French retailers, with React, Next.js and TypeScript. Product, search and listing pages, and the shared components behind them, in a team of about 40.
-- **Think-it**, 2024 to 2025: the MDS connector UI, a Gaia-X project funded by the German Federal Ministry of Transport ([45 merged pull requests](https://github.com/Mobility-Data-Space/mds-edc-ui/pulls?q=is%3Apr+author%3Amkhinini-motaz+is%3Amerged)). Server-side rendering, SEO, Playwright end-to-end tests and code reviews.
+- **Decade**, since 2025: software engineer on e-commerce sites for major French retailers, with React, Next.js and TypeScript. Product, search and listing pages, and the shared components behind them, in a team of about 40. I work on the performance, SEO and accessibility of purchase journeys, with code reviews and pair programming.
+- **Think-it**, 2024 to 2025: the MDS connector UI, a Gaia-X project funded by the German Federal Ministry of Transport ([45 merged pull requests](https://github.com/Mobility-Data-Space/mds-edc-ui/pulls?q=is%3Apr+author%3Amkhinini-motaz+is%3Amerged)). Server-side rendering, SEO, Playwright end-to-end tests and code reviews, in distributed international Scrum teams of 8. I led on the technical side: library and tooling choices, standards and mentoring.
 - **GhostChef restaurant**, 2021 to 2023: co-founder. I was the sole technical lead and also ran operations: clients, suppliers, marketing and finances.
-- **Anypli**, 2018 to 2022: full-stack work with Laravel, MySQL, React, Next.js, Vue.js and Nuxt. Anypli placed me with client teams such as Webdentiste and Rise Up, and I led the technical side of client projects.
+- **Anypli**, 2018 to 2022: full-stack work with Laravel, MySQL, React, Next.js, Vue.js and Nuxt. Anypli placed me with client teams of up to 10, such as Webdentiste and Rise Up. I led the technical side of client projects: architecture choices, standards, code review and intern supervision.
 - **Subvitamine**, near Montpellier, France, 2018: my final-year engineering internship.
+
+Across Anypli and Think-it I mentored 3 to 5 junior developers and interviewed developer candidates.
+
+**Education:** software engineering degree (Diplôme d'Ingénieur en Génie Logiciel), 2015 to 2018.
 
 ## How I build
 
@@ -59,7 +63,7 @@ These repositories hold the code I wrote before coding agents. Their history is 
 
 ## Claude Code
 
-For my own projects I tune Claude Code and measure each change on my session transcripts. I decide what to measure and change; Claude Code writes most of the scripts, which are public in [claude-code-session-toolkit](https://github.com/mkhinini-motaz/claude-code-session-toolkit).
+For my own projects I tune Claude Code and measure each change on my session transcripts. I decide what to measure and change; Claude Code writes the scripts, which are public in [claude-code-session-toolkit](https://github.com/mkhinini-motaz/claude-code-session-toolkit).
 
 - Up to 32% fewer main-thread tokens by compacting at 300k tokens instead of 400k, and up to 30% fewer subagent tokens at 200k (a replay of my transcripts, so upper bounds).
 - 13% lower cost from two plugins for terse answers and minimal code, in a blind A/B test of 16 runs with the same graded quality.
