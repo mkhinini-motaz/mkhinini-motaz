@@ -7,10 +7,13 @@ Now I'm a software engineer at Decade, on high-traffic French e-commerce sites, 
 - **[GhostChef](https://github.com/mkhinini-motaz/ghostchef)**: a food-ordering platform, written by hand from 2019 in Laravel, React, React Native and MySQL ([code](https://github.com/stars/mkhinini-motaz/lists/ghostchef)). The restaurant ran on it from 2021 to 2023.
 - **GhostChef delivery platform**: the rebuild I started in 2026 with Claude Code, in development and private. [Case study](https://github.com/mkhinini-motaz/ghostchef).
   - A Laravel API; Next.js and MUI web apps for admins, shops and customers; four React Native apps for customers, merchants, riders and admins; a Socket.IO realtime server.
-  - 9,733 automated tests: 4,879 in the API, 4,561 across the phone apps, and the rest for the realtime server, the simulator and the web apps.
+  - 11,069 automated tests: 5,544 in the API, 5,211 across the phone apps, and the rest for the realtime server, the simulator and the web apps.
 - **[Car Rental](https://github.com/mkhinini-motaz/car-rental)**: software to run a small car rental agency in Tunisia (fleet, bookings, contracts, cash book). Built with Claude Code.
   - Laravel API, React Native staff app and Next.js web app; 241 tests (99 API, 135 web, 7 phone app) run by CI.
   - Five UI languages, among them Arabic and two forms of Tunisian Arabic. Car handover works offline on the phone, and money is stored in integer millimes, never floats.
+- **[Life dashboard](https://github.com/mkhinini-motaz/life-dashboard)**: an iPhone app that keeps money, loans, promises and belongings in one place, with no server. Built with Claude Code.
+  - One typed or spoken sentence becomes a record: rules read it first, and a small language model on the phone can help. Nothing is sent to a cloud AI.
+  - React Native, Expo, SQLite and Swift modules; backups encrypted on the phone; 426 tests.
 - **First Car Rental** ([app](https://github.com/mkhinini-motaz/car), [API](https://github.com/mkhinini-motaz/carapi)): the same idea, written by hand from 2024 to 2025.
 - **[msk-log](https://www.npmjs.com/package/msk-log)** ([code](https://github.com/mkhinini-motaz/logger)): a small npm logger from 2018 that colours console output and can write it to a file.
 - **[dev-notes](https://github.com/mkhinini-motaz/dev-notes)**: short notes on build problems I hit with Expo and React Native, one per file.
