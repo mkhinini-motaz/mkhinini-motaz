@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 214" role="img" aria-label="How I work with AI: I write the spec, Claude Code builds in small slices with tests, bots and tools attack the result, I review it against the spec, then I measure and improve the rules for the next feature">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2328;text-anchor:middle}
+.s{font-size:14px}.h{font-size:18px;font-weight:600}.w{font-size:13px;fill:#59636e}
+rect{stroke-width:2}.me{fill:#eaf1ff;stroke:#2f6fde}.ai{fill:#fff0e8;stroke:#e8743b}
+path{fill:none;stroke:#59636e;stroke-width:2}.t{fill:#59636e;stroke:none}
+@media (prefers-color-scheme:dark){text{fill:#e6edf3}.w{fill:#9198a1}.me{fill:#12233f;stroke:#4493f8}.ai{fill:#3a2115;stroke:#f0883e}path{stroke:#9198a1}.t{fill:#9198a1}}
+</style>
+<rect class="me" x="8" y="30" width="168" height="104" rx="10"/><text class="w" x="92" y="20">I decide</text><text class="h" x="92" y="62">1. Spec</text><text class="s" x="92" y="90">Goal, acceptance</text><text class="s" x="92" y="110">criteria, decisions</text>
+<path d="M177 82h9"/><path class="t" d="M185 77l7 5l-7 5z"/>
+<rect class="ai" x="192" y="30" width="168" height="104" rx="10"/><text class="w" x="276" y="20">Claude Code</text><text class="h" x="276" y="62">2. Build</text><text class="s" x="276" y="90">Small slices,</text><text class="s" x="276" y="110">each with tests</text>
+<path d="M361 82h9"/><path class="t" d="M369 77l7 5l-7 5z"/>
+<rect class="ai" x="376" y="30" width="168" height="104" rx="10"/><text class="w" x="460" y="20">Claude Code and tools</text><text class="h" x="460" y="62">3. Attack</text><text class="s" x="460" y="90">Simulated users,</text><text class="s" x="460" y="110">mutation tests, scans</text>
+<path d="M545 82h9"/><path class="t" d="M553 77l7 5l-7 5z"/>
+<rect class="me" x="560" y="30" width="168" height="104" rx="10"/><text class="w" x="644" y="20">I decide</text><text class="h" x="644" y="62">4. Review</text><text class="s" x="644" y="90">Against the spec;</text><text class="s" x="644" y="110">I overrule it if wrong</text>
+<path d="M729 82h9"/><path class="t" d="M737 77l7 5l-7 5z"/>
+<rect class="me" x="744" y="30" width="168" height="104" rx="10"/><text class="w" x="828" y="20">I decide</text><text class="h" x="828" y="62">5. Measure</text><text class="s" x="828" y="90">Cost and misses,</text><text class="s" x="828" y="110">two weeks later</text>
+<path d="M828 136v28q0 10 -10 10H102q-10 0 -10 -10v-20"/><path class="t" d="M87 145l5 -8l5 8z"/><text class="s" x="460" y="198">better rules for the next feature</text></svg>

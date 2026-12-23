@@ -2,6 +2,14 @@ I'm a full-stack engineer in M'saken, Tunisia. I build web and mobile products w
 
 Now I'm a software engineer at Decade, on high-traffic French e-commerce sites, in a project team of about 40. Before that I led on the technical side at Think-it, on the [Mobility Data Space connector UI](https://github.com/Mobility-Data-Space/mds-edc-ui), and on client projects at Anypli. That makes about 8 years, counting the years I ran GhostChef.
 
+## How I get good work out of AI
+
+![I write the spec, Claude Code builds in small slices with tests, bots and tools attack the result, I review it against the spec, then I measure and improve the rules](ai-workflow.svg)
+
+- **Checked, not trusted.** GhostChef's rebuild has 11,069 automated tests, and bots play a whole evening in a [simulated town](https://github.com/mkhinini-motaz/ghostchef#simulation-testing).
+- **I overrule the agent** when it is wrong: [four examples](https://github.com/mkhinini-motaz/ghostchef#how-i-work-with-a-coding-agent).
+- **I measure my setup.** One change cut cost by 13% at the same graded quality, in a [blind test of 16 runs](#claude-code).
+
 ## Projects
 
 - **[GhostChef](https://github.com/mkhinini-motaz/ghostchef)**: a food-ordering platform, written by hand from 2019 in Laravel, React, React Native and MySQL ([code](https://github.com/stars/mkhinini-motaz/lists/ghostchef)). The restaurant ran on it from 2021 to 2023.
