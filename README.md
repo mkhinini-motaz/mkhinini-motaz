@@ -6,7 +6,7 @@ Now I'm a software engineer at Decade, on high-traffic French e-commerce sites, 
 
 ![I write the spec, Claude Code builds in small slices with tests, bots and tools attack the result, I review it against the spec, then I measure and improve the rules](ai-workflow.svg)
 
-- **Checked, not trusted.** GhostChef's rebuild has 11,688 automated tests, all run every night, and bots play a whole evening in a [simulated town](https://github.com/mkhinini-motaz/ghostchef#simulation-testing).
+- **Checked, not trusted.** GhostChef's rebuild has 11,843 automated tests, all run every night, and bots play a whole evening in a [simulated town](https://github.com/mkhinini-motaz/ghostchef#simulation-testing).
 - **I overrule the agent** when it is wrong: [four examples](https://github.com/mkhinini-motaz/ghostchef#how-i-work-with-a-coding-agent).
 - **I measure my setup.** One change cut cost by 13% at the same graded quality, in a [blind test of 16 runs](#claude-code).
 
@@ -15,7 +15,7 @@ Now I'm a software engineer at Decade, on high-traffic French e-commerce sites, 
 - **[GhostChef](https://github.com/mkhinini-motaz/ghostchef)**: a food-ordering platform, written by hand from 2019 in Laravel, React, React Native and MySQL ([code](https://github.com/stars/mkhinini-motaz/lists/ghostchef)). The restaurant ran on it from 2021 to 2023.
 - **GhostChef delivery platform**: the rebuild I started in 2026 with Claude Code, in development and private. [Case study](https://github.com/mkhinini-motaz/ghostchef).
   - A Laravel API; Next.js and MUI web apps for admins, shops and customers; four React Native apps for customers, merchants, riders and admins; a Socket.IO realtime server.
-  - 11,688 automated tests: 5,585 in the API, 5,297 across the phone apps, 490 in the browser, and the rest for the realtime server and the simulator.
+  - 11,843 automated tests: 5,664 in the API, 5,356 across the phone apps, 499 in the browser, and the rest for the realtime server and the simulator.
 - **[Car Rental](https://github.com/mkhinini-motaz/car-rental)**: software to run a small car rental agency in Tunisia (fleet, bookings, contracts, cash book). Built with Claude Code.
   - Laravel API, React Native staff app and Next.js web app; 241 tests (99 API, 135 web, 7 phone app) run by CI.
   - Five UI languages, among them Arabic and two forms of Tunisian Arabic. Car handover works offline on the phone, and money is stored in integer millimes, never floats.
